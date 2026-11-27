@@ -34,4 +34,4 @@ This is a static frontend demonstration. Property cards and filter controls are 
 
 ## Repository
 
-[View source on GitHub](https://github.com/DM-IT43/real-estate-website-demo)
+[View source on GitHub](https://github.com/mahbur-dev/real-estate-website-demo)
